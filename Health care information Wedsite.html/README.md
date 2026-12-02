@@ -1,17 +1,4 @@
-Experiment: Health Care Information Website
 
-Aim :
-
-To design and develop a colourful Health Care Information Website using HTML and CSS. The website provides information about health care services, healthy food, exercise, and daily health tips.
-
-Procedure:
-
-1. Open Visual Studio Code (VS Code).
-2. Create a new folder named `HealthCareWebsite`.
-3. Create a new file named `index.html`.
-4. Write the basic HTML structure in the file.
-5. Add CSS styles inside the `<style>` tag in the `<head>` section.
-6. Create different sections such as Home, About, Services
 
 <!DOCTYPE html>
 <html>
