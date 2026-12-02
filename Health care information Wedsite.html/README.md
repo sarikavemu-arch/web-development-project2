@@ -11,12 +11,8 @@ Procedure:
 3. Create a new file named `index.html`.
 4. Write the basic HTML structure in the file.
 5. Add CSS styles inside the `<style>` tag in the `<head>` section.
-6. Create different sections such as Home, About, Services, Health Tips, and Contact.
-7. Apply background colours, gradients, text styles, and card designs using CSS.
-8. Save the file using `Ctrl + S`.
-9. Run the HTML file using Live Server.
-10. View the final Health Care Information Website output in the browser.
-11. 
+6. Create different sections such as Home, About, Services
+
 <!DOCTYPE html>
 <html>
 <head>
